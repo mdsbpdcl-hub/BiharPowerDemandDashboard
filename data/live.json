@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-11-29T04:14:39+05:30",
+ "fetched_at": "2026-11-29T05:11:53+05:30",
  "source": "Bihar SLDC (BSPTCL) SCADA - sldc.bsptcl.co.in",
  "tls_verified": false,
  "latest": {
-  "ts": "2026-11-29T04:08:00+05:30",
-  "DemandMet": 3181.6,
-  "NB_DEMAND_MET": 1431.93,
-  "SB_DEMAND_MET": 920.34,
-  "Actual": 2321.4,
-  "Scheduled": 2437.76,
-  "Deviation": -116.36,
-  "NB_NET_DWL": 571.73,
-  "NB_NET_SCHD": 1517.06,
-  "SB_NET_DWL": 920.34,
-  "SB_NET_SCHD": 1780.9,
-  "StateGeneration": 860.2,
-  "ThermalGeneration": 232.0,
-  "RAILWAY_DRAWL": -25.97,
+  "ts": "2026-11-29T05:01:30+05:30",
+  "DemandMet": 3401.24,
+  "NB_DEMAND_MET": 1524.4,
+  "SB_DEMAND_MET": 1050.78,
+  "Actual": 2554.44,
+  "Scheduled": 2755.23,
+  "Deviation": -200.79,
+  "NB_NET_DWL": 677.59,
+  "NB_NET_SCHD": 1660.35,
+  "SB_NET_DWL": 1050.78,
+  "SB_NET_SCHD": 1949.11,
+  "StateGeneration": 846.81,
+  "ThermalGeneration": 226.34,
+  "RAILWAY_DRAWL": -42.35,
   "Freq": 50.08
  },
  "latest_is_fresh": true,
@@ -401,6 +401,78 @@
    "schedule": 2437.76,
    "nb": 1431.93,
    "sb": 920.34,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T04:11:30+05:30",
+   "demand": 3231.42,
+   "drawl": 2368.0,
+   "schedule": 2437.76,
+   "nb": 1458.14,
+   "sb": 942.24,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T04:26:30+05:30",
+   "demand": 3255.38,
+   "drawl": 2396.05,
+   "schedule": 2461.93,
+   "nb": 1451.1,
+   "sb": 978.69,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T04:30:30+05:30",
+   "demand": 3275.74,
+   "drawl": 2411.35,
+   "schedule": 2461.93,
+   "nb": 1456.15,
+   "sb": 985.36,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T04:34:30+05:30",
+   "demand": 3263.96,
+   "drawl": 2399.37,
+   "schedule": 2505.72,
+   "nb": 1463.9,
+   "sb": 968.42,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T04:38:30+05:30",
+   "demand": 3279.15,
+   "drawl": 2422.95,
+   "schedule": 2505.72,
+   "nb": 1463.32,
+   "sb": 992.02,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T04:43:00+05:30",
+   "demand": 3328.1,
+   "drawl": 2469.77,
+   "schedule": 2505.72,
+   "nb": 1485.94,
+   "sb": 1023.29,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T04:47:30+05:30",
+   "demand": 3317.68,
+   "drawl": 2457.09,
+   "schedule": 2644.14,
+   "nb": 1479.66,
+   "sb": 1008.51,
+   "freq": 50.08
+  },
+  {
+   "ts": "2026-11-29T05:01:30+05:30",
+   "demand": 3401.24,
+   "drawl": 2554.44,
+   "schedule": 2755.23,
+   "nb": 1524.4,
+   "sb": 1050.78,
    "freq": 50.08
   }
  ],
