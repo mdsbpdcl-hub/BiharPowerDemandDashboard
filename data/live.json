@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-11-30T04:18:28+05:30",
+ "fetched_at": "2026-11-30T05:17:02+05:30",
  "source": "Bihar SLDC (BSPTCL) SCADA - sldc.bsptcl.co.in",
  "tls_verified": false,
  "latest": {
-  "ts": "2026-11-30T04:08:00+05:30",
-  "DemandMet": 3188.01,
-  "NB_DEMAND_MET": 1461.52,
-  "SB_DEMAND_MET": 1222.0,
-  "Actual": 2601.14,
-  "Scheduled": 2651.59,
-  "Deviation": -50.45,
-  "NB_NET_DWL": 874.64,
-  "NB_NET_SCHD": 1489.77,
-  "SB_NET_DWL": 1222.0,
-  "SB_NET_SCHD": 1748.86,
-  "StateGeneration": 586.87,
-  "ThermalGeneration": 237.99,
-  "RAILWAY_DRAWL": -22.97,
+  "ts": "2026-11-30T05:08:30+05:30",
+  "DemandMet": 3569.96,
+  "NB_DEMAND_MET": 1569.95,
+  "SB_DEMAND_MET": 1456.87,
+  "Actual": 2991.93,
+  "Scheduled": 3002.54,
+  "Deviation": -10.61,
+  "NB_NET_DWL": 991.92,
+  "NB_NET_SCHD": 1647.04,
+  "SB_NET_DWL": 1456.87,
+  "SB_NET_SCHD": 1933.49,
+  "StateGeneration": 578.03,
+  "ThermalGeneration": 228.19,
+  "RAILWAY_DRAWL": -27.1,
   "Freq": 50.08
  },
  "latest_is_fresh": true,
@@ -393,7 +393,18 @@
    "nb": 1461.52,
    "sb": 1222.0,
    "freq": 50.08
+  },
+  {
+   "ts": "2026-11-30T05:08:30+05:30",
+   "demand": 3569.96,
+   "drawl": 2991.93,
+   "schedule": 3002.54,
+   "nb": 1569.95,
+   "sb": 1456.87,
+   "freq": 50.08
   }
  ],
- "errors": []
+ "errors": [
+  "series: HTTP Error 500: Internal Server Error"
+ ]
 }
